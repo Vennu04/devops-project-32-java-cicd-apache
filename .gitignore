@@ -1,0 +1,20 @@
+# Maven build output
+JavaApp-CICD/target/
+
+# Eclipse IDE build-output mirror (stale duplicate of source, not needed)
+JavaApp-CICD/bin/
+
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+
+# Logs / scan reports produced at pipeline runtime
+*.log
+trivy.txt
+dependency-check-report.html
+
+# OS/editor cruft
+.DS_Store
+*.swp
